@@ -1,8 +1,8 @@
 ---
 title: My Offers
 slug: my-offers
-description: Responding to a parity gap with an iterative, strategic architecture
-brief: As the lead product designer, my objective was not simply to replicate the web feature, but to architect a native mobile experience from the ground up. This required designing for current data while simultaneously planning for the influx of offers that would eventually route to this screen.
+description: Closing the web to mobile parity gap through strategic architecture.
+brief: Closing the web to mobile parity gap through strategic architecture.
 imageUrl: /images/projects/my-offers/cover.webp
 category: FINTECH, MOBILE
 role: Lead Product Designer
@@ -10,9 +10,7 @@ timeline: 3 Months
 team:
   - Lead Product Designer
   - Product Strategist
-  - Design System Team
-  - Accessibility Team
-  - Engineering Pod
+  - Marketing Strategy Leads
 order: 1
 ---
 
@@ -23,10 +21,10 @@ order: 1
 <h3 class="section-title">The Mobile Native Offer Ecosystem</h3>
 </div>
 <div class="section-intro-col">
-<p class="section-intro">Responding to a parity gap with an iterative, strategic architecture.</p>
+<p class="section-intro">Closing the web to mobile parity gap through strategic architecture.</p>
 </div>
 <div class="section-body-col">
-<p>The web experience featured a dedicated space for targeted user offers, but the mobile application lacked this critical real estate. This discrepancy forced a reliance on oversaturated outbound marketing channels, resulting in measurable email fatigue. As the lead product designer, my objective was not simply to replicate the web feature, but to architect a native mobile experience from the ground up. This required designing for current data while simultaneously planning for the influx of offers that would eventually route to this screen.</p>
+<p>The mobile application lacked a dedicated space for targeted offers, forcing reliance on saturated outbound marketing and causing email fatigue. The objective was to architect a native experience that resolved this parity gap while establishing a scalable framework for future data routing.</p>
 </div>
 </section>
 
