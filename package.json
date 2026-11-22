@@ -66,5 +66,5 @@
     "vite": "$vite",
     "vitest": "$vitest"
   },
-  "packageManager": "pnpm@11.5.0"
+  "packageManager": "pnpm@12.21.0"
 }
