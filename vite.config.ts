@@ -264,6 +264,7 @@ export default defineConfig(() => ({
       workbox: {
         cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webp,woff2}'],
+        globIgnores: ['**/images/projects/**/*.png'],
         navigateFallback: undefined,
         runtimeCaching: [
           {
