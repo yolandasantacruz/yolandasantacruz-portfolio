@@ -25,6 +25,6 @@ describe('FooterComponent', () => {
 
   it('should render copyright text', () => {
     const p = fixture.debugElement.query(By.css('.copyright')).nativeElement;
-    expect(p.textContent).toContain('Yolanda Santa Cruz © 2026');
+    expect(p.textContent).toContain(`Yolanda Santa Cruz © ${new Date().getFullYear()}`);
   });
 });
